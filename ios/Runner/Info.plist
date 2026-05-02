@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>출퇴근 기록을 위해 현재 위치를 사용합니다.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>자동 출퇴근 감지를 위해 백그라운드에서도 위치를 사용합니다.</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>자동 출퇴근 감지를 위해 위치를 사용합니다.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>근무표 사진을 촬영하기 위해 카메라를 사용합니다.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>근무표 이미지를 선택하기 위해 사진 라이브러리에 접근합니다.</string>
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>location</string>
+        <string>fetch</string>
+    </array>
+    <key>CFBundleDisplayName</key>
+    <string>ShiftCal</string>
+    <key>CFBundleName</key>
+    <string>shiftcal</string>
+</dict>
+</plist>
